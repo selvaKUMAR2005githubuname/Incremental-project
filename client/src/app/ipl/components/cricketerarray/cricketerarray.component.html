@@ -1,0 +1,37 @@
+<h2>Cricketer List</h2>
+
+<button type="button" (click)="toggleCricketers()">
+  {{ showCricketers ? 'Hide Cricketers' : 'Show Cricketers' }}
+</button>
+
+<div *ngIf="showCricketers; else hiddenMessage">
+
+  <div *ngFor="let cricketer of cricketers; let i = index">
+
+    <p>Serial Number: {{ i + 1 }}</p>
+
+    <p>Cricketer Name: {{ cricketer.cricketerName | uppercase }}</p>
+
+    <p>Age: {{ cricketer.age }}</p>
+
+    <p>Nationality: {{ cricketer.nationality | titlecase }}</p>
+
+    <p>Role: {{ cricketer.role | uppercase }}</p>
+
+    <p>Total Runs: {{ cricketer.totalRuns | number }}</p>
+
+    <p>Total Wickets: {{ cricketer.totalWickets | number }}</p>
+
+    <p>Experience: {{ cricketer.experience }}</p>
+
+    <p>Team ID: {{ cricketer.teamId }}</p>
+
+    <hr>
+
+  </div>
+
+</div>
+
+<ng-template #hiddenMessage>
+  <p>Cricketer list is hidden.</p>
+</ng-template>

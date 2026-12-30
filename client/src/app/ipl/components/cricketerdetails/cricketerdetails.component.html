@@ -1,0 +1,32 @@
+<h2>Cricketer Details</h2>
+ 
+<div *ngIf="cricketer; else notFound">
+ 
+  <p>Cricketer ID: {{ cricketer.cricketerId }}</p>
+ 
+  <p>Name: {{ cricketer.cricketerName | uppercase }}</p>
+ 
+  <p>Age: {{ cricketer.age }}</p>
+ 
+  <p>Nationality: {{ cricketer.nationality | titlecase }}</p>
+ 
+  <p>Role: {{ cricketer.role | uppercase }}</p>
+ 
+  <p>Total Runs: {{ cricketer.totalRuns | number }}</p>
+ 
+  <p>Total Wickets: {{ cricketer.totalWickets | number }}</p>
+ 
+  <p>Experience: {{ cricketer.experience }}</p>
+ 
+  <h3>Route Information</h3>
+ 
+  <p>Retrieved Cricketer ID: {{ cricketerId }}</p>
+ 
+  <p>Retrieved Role: {{ role }}</p>
+ 
+</div>
+ 
+<ng-template #notFound>
+<p>Cricketer Not Found</p>
+</ng-template>
+has context menu

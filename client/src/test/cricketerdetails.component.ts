@@ -1,0 +1,1 @@
+export { CricketerDetailsComponent } from '../app/ipl/components/cricketerdetails/cricketerdetails.component';
